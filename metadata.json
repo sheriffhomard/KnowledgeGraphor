@@ -1,0 +1,6 @@
+{
+  "name": "KnowledgeGraphor",
+  "description": "Graph-first intelligent knowledge management foundation with centralized schema, local document storage, and transactional outbox synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
