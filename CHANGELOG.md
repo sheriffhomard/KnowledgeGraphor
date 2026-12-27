@@ -24,6 +24,11 @@ All notable changes to KnowledgeGraphor will be documented in this file.
   - Added `tests/graphExplorerApi.test.ts` (empty state, 7 specialized views, server-side author/type filtering & facets, 66-node progressive depth & pagination, contextual node details with Document preview, saved views CRUD, and invalid filter validation).
   - Added `src/components/graph/KnowledgeGraphWorkspace.test.tsx` (empty state, all 7 view tabs & view switching, API error alert + Retry recovery, and filtered-empty state).
   - Added `CONTEXT.md`; updated `docs/GRAPH_SCHEMA.md`, `docs/ARCHITECTURE.md` (ADR-007), `README.md`, and `CHANGELOG.md`.
+- **Branding, French README & First Debian Release (`.deb`)**:
+  - Generated the official KnowledgeGraphor logo (`src/assets/images/knowledgegraphor_logo_1798368803023.jpg` & `docs/assets/logo.jpg`) and integrated it into `AppShell.tsx`, `index.html`, and the Debian launcher icon.
+  - Added a crisp vector UI capture (`docs/assets/screenshot-graph-explorer.svg`) matching real `KG_NODE_LABEL_REGISTRY` colors and shapes.
+  - Translated and expanded `README.md` in French with badges, icons, Mermaid architecture diagram, detailed feature tables, and `.deb` / Docker installation guides.
+  - Updated `package.json` to `knowledgegraphor@0.5.0`, added reproducible packaging script `deploy/build-deb.sh`, and generated `releases/v0.5.0/knowledgegraphor_0.5.0_all.deb`, `SHA256SUMS`, and `RELEASE_NOTES.md`.
 
 ## [0.4.0] - 2026-12-21
 

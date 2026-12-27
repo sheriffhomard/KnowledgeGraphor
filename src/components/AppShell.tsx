@@ -86,21 +86,32 @@ export function AppShell({ children }: { children: ReactNode }) {
       >
         <div className="flex h-14 shrink-0 items-center justify-between border-b border-hairline px-3.5">
           {navSidebarOpen ? (
-            <NavLink
-              to="/"
-              className="truncate text-[15px] font-bold tracking-tight text-ink whitespace-nowrap shrink-0"
-              style={{ fontFamily: 'var(--font-display)' }}
-            >
-              KnowledgeGraphor
+            <NavLink to="/" className="flex items-center gap-2 min-w-0 whitespace-nowrap shrink-0">
+              <img
+                src="/src/assets/images/knowledgegraphor_logo_1798368803023.jpg"
+                alt="KnowledgeGraphor logo"
+                referrerPolicy="no-referrer"
+                className="h-7 w-7 shrink-0 rounded-md border border-hairline object-cover"
+              />
+              <span
+                className="truncate text-[15px] font-bold tracking-tight text-ink"
+                style={{ fontFamily: 'var(--font-display)' }}
+              >
+                KnowledgeGraphor
+              </span>
             </NavLink>
           ) : (
             <NavLink
               to="/"
-              className="mx-auto text-sm font-bold text-ink"
-              style={{ fontFamily: 'var(--font-display)' }}
+              className="mx-auto flex items-center justify-center"
               aria-label="KnowledgeGraphor Home"
             >
-              KG
+              <img
+                src="/src/assets/images/knowledgegraphor_logo_1798368803023.jpg"
+                alt="KnowledgeGraphor logo"
+                referrerPolicy="no-referrer"
+                className="h-7 w-7 rounded-md border border-hairline object-cover"
+              />
             </NavLink>
           )}
           {navSidebarOpen && (
